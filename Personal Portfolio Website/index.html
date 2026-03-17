@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ankitha N · product engineer</title>
+  <!-- clean modern reset & professional palette -->
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+      background: #f4f7fc;
+      color: #1e2b3c;
+      line-height: 1.5;
+      padding: 2rem 1.5rem;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    /* main card – refined, subtle, professional */
+    .portfolio-card {
+      max-width: 1100px;
+      width: 100%;
+      background: #ffffff;
+      border-radius: 2rem;
+      box-shadow: 0 25px 45px -18px rgba(0, 30, 60, 0.25),
+                  0 10px 20px -10px rgba(0, 20, 40, 0.15);
+      padding: 2.5rem 2.5rem;
+      border: 1px solid rgba(255, 255, 255, 0.7);
+    }
+
+    /* ===== HEADER with refined typography ===== */
+    .page-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1.5rem 2rem;
+      margin-bottom: 2rem;
+      border-bottom: 2px solid #e9eef3;
+      padding-bottom: 1.5rem;
+    }
+
+    .name-title h1 {
+      font-size: 2.8rem;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      color: #0a2647;
+      line-height: 1.2;
+    }
+
+    .name-title .badge {
+      background: #1e385a;
+      color: white;
+      padding: 0.3rem 1.2rem;
+      border-radius: 40px;
+      font-weight: 500;
+      font-size: 0.95rem;
+      display: inline-block;
+      margin-top: 0.5rem;
+      border: 1px solid #2e4c74;
+    }
+
+    .contact-mini {
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+      background: #f0f5fe;
+      padding: 0.7rem 1.5rem;
+      border-radius: 50px;
+      border: 1px solid #d9e5fc;
+    }
+
+    .contact-mini a {
+      text-decoration: none;
+      color: #1e3a5f;
+      font-weight: 500;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      font-size: 0.95rem;
+      transition: 0.2s;
+    }
+
+    .contact-mini a:hover {
+      color: #0f2b48;
+    }
+
+    /* ===== PROFILE + ABOUT – balanced & elegant ===== */
+    .profile-about {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2.5rem 3rem;
+      margin: 2rem 0 2.5rem;
+      align-items: center;
+    }
+
+    .profile-image {
+      flex: 1 1 240px;
+      display: flex;
+      justify-content: center;
+    }
+
+    /* professional SVG portrait – clean, vector, professional vibe */
+    .image-circle {
+      width: 240px;
+      height: 240px;
+      border-radius: 50%;
+      background: #ffffff;
+      box-shadow: 0 18px 30px -12px rgba(0, 35, 70, 0.25);
+      border: 5px solid white;
+      outline: 1px solid #e2eaf2;
+    }
+
+    .about-text {
+      flex: 3 1 360px;
+    }
+
+    .about-text h2 {
+      font-size: 2rem;
+      font-weight: 550;
+      color: #0b2a44;
+      border-left: 6px solid #3a6b9b;
+      padding-left: 1.3rem;
+      margin-bottom: 1.3rem;
+    }
+
+    .about-text p {
+      font-size: 1.15rem;
+      margin-bottom: 1.2rem;
+      color: #253c5c;
+      background: #f9fcff;
+      padding: 1.3rem 1.8rem;
+      border-radius: 24px;
+      border: 1px solid #eef4fd;
+      line-height: 1.6;
+    }
+
+    .highlight {
+      font-weight: 600;
+      color: #1d4e7c;
+    }
+
+    /* ===== CONTACT SECTION – detailed, structured ===== */
+    .contact-section {
+      background: #f9fcff;
+      border-radius: 2rem;
+      padding: 2rem 2.2rem 2.2rem;
+      margin: 1.8rem 0 0.5rem;
+      border: 1px solid #e2ebf6;
+    }
+
+    .contact-section h2 {
+      font-size: 2rem;
+      font-weight: 550;
+      color: #0f2e48;
+      display: flex;
+      align-items: center;
+      gap: 0.7rem;
+      margin-bottom: 2rem;
+    }
+
+    .contact-section h2::after {
+      content: '';
+      flex: 1;
+      height: 2px;
+      background: linear-gradient(90deg, #a1b9db, transparent);
+    }
+
+    .contact-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2.5rem 3.5rem;
+      justify-content: space-between;
+    }
+
+    .contact-details {
+      display: flex;
+      flex-direction: column;
+      gap: 1.1rem;
+      min-width: 280px;
+    }
+
+    .contact-item {
+      display: flex;
+      align-items: center;
+      gap: 0.8rem 1.2rem;
+      flex-wrap: wrap;
+      background: white;
+      padding: 0.9rem 1.8rem;
+      border-radius: 60px;
+      border: 1px solid #dde6f5;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.02);
+    }
+
+    .contact-item span:first-child {
+      font-weight: 600;
+      color: #264e73;
+      min-width: 70px;
+    }
+
+    .contact-item a, .contact-item address {
+      font-style: normal;
+      color: #1e3f60;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .contact-item a:hover {
+      text-decoration: underline;
+      color: #0f3052;
+    }
+
+    .location-badge {
+      background: #ecf3fc;
+      border-radius: 30px;
+      padding: 0.2rem 1.2rem;
+      font-weight: 500;
+    }
+
+    .social-links {
+      display: flex;
+      gap: 1rem;
+      margin-left: 0.5rem;
+    }
+
+    .social-link {
+      background: white;
+      width: 46px;
+      height: 46px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.4rem;
+      box-shadow: 0 4px 8px #001d3d0d;
+      transition: all 0.2s;
+      border: 1px solid #c7dafe;
+      text-decoration: none;
+      color: #1e3f60;
+    }
+
+    .social-link:hover {
+      background: #1e3f60;
+      color: white;
+      border-color: #1e3f60;
+      transform: translateY(-3px);
+    }
+
+    .availability-card {
+      background: #ffffff;
+      padding: 1.2rem 2rem;
+      border-radius: 60px;
+      border: 1px solid #ccdefa;
+      box-shadow: 0 5px 12px -8px #132e4d1a;
+    }
+
+    .availability-card strong {
+      color: #1e3f60;
+      font-weight: 650;
+    }
+
+    .footnote {
+      text-align: center;
+      margin-top: 2rem;
+      font-size: 0.95rem;
+      color: #4c617b;
+      border-top: 1px solid #dce5f0;
+      padding-top: 1.2rem;
+    }
+
+    /* ===== RESPONSIVE TWEAKS ===== */
+    @media screen and (max-width: 650px) {
+      body { padding: 1rem; }
+      .portfolio-card { padding: 1.5rem; }
+      .page-header { flex-direction: column; align-items: start; }
+      .name-title h1 { font-size: 2.2rem; }
+      .contact-mini { width: 100%; justify-content: flex-start; }
+      .image-circle { width: 200px; height: 200px; }
+    }
+
+    @media screen and (max-width: 450px) {
+      .contact-item { flex-direction: column; align-items: flex-start; }
+      .contact-item span:first-child { min-width: auto; }
+    }
+
+    /* repository note styling (professional hint) */
+    .repo-note {
+      margin-top: 1.8rem;
+      font-size: 0.9rem;
+      background: #eaf1fc;
+      padding: 0.6rem 2rem;
+      border-radius: 60px;
+      color: #1d3d5c;
+      border: 1px solid #c5d7f2;
+    }
+    .repo-note a {
+      color: #14437c;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .repo-note a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <div class="portfolio-card">
+    <!-- HEADER with updated name & quick contact -->
+    <header class="page-header">
+      <div class="name-title">
+        <h1>Ankitha N</h1>
+        <div class="badge">product engineer · frontend specialist</div>
+      </div>
+      <div class="contact-mini">
+        <a href="mailto:ankitha.n@professional.dev">📧 ankitha.n@professional.dev</a>
+        <a href="tel:+918053714134">📞 +91 80537 14134</a>
+        <a href="#">📍 Yalahanka, Bengaluru</a>
+      </div>
+    </header>
+
+    <!-- PROFILE IMAGE (SVG) + ABOUT section -->
+    <div class="profile-about">
+      <!-- professional vector portrait (inline SVG) distinctive & formal -->
+      <div class="profile-image">
+        <svg class="image-circle" width="240" height="240" viewBox="0 0 240 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <!-- background & professional attire -->
+          <circle cx="120" cy="120" r="118" fill="#f0f5fe" stroke="#b7cef0" stroke-width="3"/>
+          <circle cx="120" cy="110" r="70" fill="#f8ede0"/>
+          <!-- dark hair, professional bun -->
+          <path d="M80 50 Q120 25 160 50 L160 90 Q120 75 80 90Z" fill="#1f3a5f"/>
+          <!-- facial features - refined -->
+          <circle cx="95" cy="100" r="8" fill="#2d4059"/>
+          <circle cx="145" cy="100" r="8" fill="#2d4059"/>
+          <!-- glasses – sleek, modern -->
+          <circle cx="95" cy="100" r="14" fill="none" stroke="#2b4f73" stroke-width="3"/>
+          <circle cx="145" cy="100" r="14" fill="none" stroke="#2b4f73" stroke-width="3"/>
+          <path d="M109 100 L131 100" stroke="#2b4f73" stroke-width="3" stroke-linecap="round"/>
+          <!-- subtle smile -->
+          <path d="M110 130 Q120 142 130 130" stroke="#976b5b" stroke-width="4" stroke-linecap="round" fill="none"/>
+          <!-- blazer / professional collar -->
+          <path d="M95 170 L120 195 L145 170" fill="#344e6c" opacity="0.9"/>
+          <circle cx="120" cy="200" r="10" fill="#b0c5de" stroke="#1e3a5f" stroke-width="2"/>
+          <text x="120" y="220" text-anchor="middle" font-size="16" fill="#1e3a5f" font-weight="500">⚙️</text>
+        </svg>
+      </div>
+
+      <!-- ABOUT text – professional tone -->
+      <div class="about-text">
+        <h2>✦ profile</h2>
+        <p>
+          <span class="highlight">Ankitha N</span> – product-focused frontend engineer with 5+ years of experience 
+          crafting scalable, accessible interfaces. Adept at translating complex requirements 
+          into elegant designs. Passionate about design systems and performance.
+        </p>
+        <p style="background: none; padding: 0 0.5rem; border: none; color: #2b4a6b;">
+          based in <strong>Yelahanka, Bengaluru</strong> · open to selective collaborations.
+        </p>
+      </div>
+    </div>
+
+    <!-- CONTACT SECTION – detailed with accurate location & phone -->
+    <section class="contact-section">
+      <h2>📇 contact & connect</h2>
+      <div class="contact-grid">
+        <!-- left column: full contact details -->
+        <div class="contact-details">
+          <div class="contact-item">
+            <span>phone</span>
+            <a href="tel:+918053714134">+91 80537 14134</a>
+          </div>
+          <div class="contact-item">
+            <span>email</span>
+            <a href="mailto:ankitha.n@professional.dev">ankitha.n@professional.dev</a>
+          </div>
+          <div class="contact-item">
+            <span>location</span>
+            <address class="location-badge">Yalahanka, Bengaluru · 560064</address>
+          </div>
+          <div class="contact-item">
+            <span>social</span>
+            <div class="social-links">
+              <a href="#" class="social-link" aria-label="GitHub">🐙</a>
+              <a href="#" class="social-link" aria-label="LinkedIn">🔗</a>
+              <a href="#" class="social-link" aria-label="Twitter">🐦</a>
+            </div>
+          </div>
+        </div>
+        <!-- right side: professional status / CV -->
+        <div class="availability-card">
+          <strong>📌 availability</strong><br>
+          <span style="color: #2d4f73;">freelance projects · remote · Bengaluru</span>
+          <div style="display: flex; gap: 1.2rem; margin-top: 1rem;">
+            <span style="background: #e2edff; padding: 0.3rem 1.5rem; border-radius: 40px;">📄 resume</span>
+            <span style="background: #e2edff; padding: 0.3rem 1.5rem; border-radius: 40px;">📁 portfolio</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- additional footer / note (keeps contact info visible) -->
+    <div class="footnote">
+      ✉️ preferred contact: <strong>ankitha.n@professional.dev</strong> · ⏱️ response within 24h
+    </div>
+  </div>
+
+  <!-- github URL placeholder (matches project spec) -->
+  <div class="repo-note">
+    ⭐ GitHub repository: <a href="https://github.com/username/project-name">https://github.com/username/project-name</a> 
+    · submitted by Ankitha N
+  </div>
+</body>
+</html>
